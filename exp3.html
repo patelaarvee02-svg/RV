@@ -3,24 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Special Message For You</title>
+    <title>For My Amazing Boyfriend - Happy Boyfriend Day!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to right bottom, #ffdde1, #ee9ca7); /* Soft gradient background */
+            font-family: 'Quicksand', sans-serif; /* Modern, clean font */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 100vh; /* Use min-height to ensure content fits */
+            margin: 0;
+            color: #4a4a4a;
+            text-align: center;
+            padding: 20px; /* Add some padding for mobile */
+            box-sizing: border-box; /* Include padding in element's total width and height */
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* More prominent shadow */
+            padding: 40px;
+            max-width: 650px; /* Slightly wider container */
+            width: 100%; /* Ensure it takes full width on smaller screens */
+            animation: fadeIn 2s ease-in-out;
+            position: relative;
+            overflow: hidden; /* For any overflow content */
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive; /* More romantic font for heading */
+            color: #e57373;
+            font-size: 3em; /* Larger heading */
+            margin-bottom: 25px;
+            animation: pulse 1.8s infinite alternate; /* Slower, smoother pulse */
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.05);
+        }
+
+        p {
+            font-size: 1.15em;
+            line-height: 1.7;
+            margin-bottom: 20px; /* Slightly less margin for tighter paragraphs */
+            color: #555;
+            font-weight: 400;
+        }
+        
+        p:last-of-type {
+            margin-bottom: 30px; /* More space before heart */
+        }
+
+        .heart {
+            font-size: 6em; /* Even bigger heart */
+            color: #ff69b4; /* Hot pink */
+            animation: beat 1s infinite alternate; /* Beat and scale back */
+            margin-top: 15px;
+            display: inline-block; /* Allows transform to work properly */
+        }
+
+        .message-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 30px; /* Larger button */
+            background-color: #e57373;
+            color: #ffffff;
+            font-size: 1.2em; /* Larger text on button */
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 10px rgba(229, 115, 115, 0.4); /* Button shadow */
+        }
+
+        .message-button:hover {
+            background-color: #d35f5f;
+            transform: translateY(-3px) scale(1.02); /* Lift and slightly scale */
+            box-shadow: 0 6px 15px rgba(229, 115, 115, 0.6);
+        }
+        
+        /* Keyframe Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.03); opacity: 0.95; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); } /* Bigger beat */
+            100% { transform: scale(1); }
+        }
+
+        /* Media Queries for smaller screens */
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px;
+                margin: 10px; /* Add some margin around the container */
+            }
+            h1 {
+                font-size: 2.2em;
+            }
+            p {
+                font-size: 1em;
+            }
+            .heart {
+                font-size: 4.5em;
+            }
+            .message-button {
+                padding: 12px 20px;
+                font-size: 1em;
+            }
+        }
+    </style>
 </head>
-<body style="background-color: #f0f8ff; text-align: center; padding: 50px; font-family: 'Arial', sans-serif;">
+<body>
 
-    <div style="font-size: 100px; color: #ff69b4; margin-bottom: 20px;">
-        &#10084;
-    </div>
+    <div class="container">
+        <h1>Happy Boyfriend Day!</h1>
+        
+        <p>
+            My dearest, I coded this just for you because you truly mean the world to me. You're the best thing that's ever happened to me
+            You're not just my boyfriend; you are my best friend, my baby, and my greatest adventure.
+        </p>
+        
+        <p>
+            Every day with you is a gift, filled with laughter, joy, and a love that grows stronger
+            with each passing moment. Your kindness and your incredible heart
+            inspire me constantly. you are the best person i ever met
+        </p>
 
-    <h1 style="color: #4682b4; font-size: 36px; margin-bottom: 10px;">
-        YOU ARE SPECIAL FOR MY LIFE
-    </h1>
+        <p>
+            I feel so incredibly lucky and grateful to have you in my life. I hope this little website
+            brings a big smile to your face, just like you bring one to mine every single day.
+            I love you more than words can say.
+        </p>
+        
+        <div class="heart">❤️</div>
 
-    <p style="color: #3cb371; font-size: 24px; font-weight: bold;">
-        I LOVE YOUBABYY
-    </p>
-
-    <div style="color: #a9a9a9; font-size: 14px; margin-top: 40px;">
-        &mdash; Happy Boyfriend Day &mdash;
+        <a href="sms:+1234567890?body=Hey handsome! I got your message on my website! I love you too! ❤️" 
+        </a>
     </div>
 
 </body>
